@@ -1,0 +1,13 @@
+Medidor_ID,Consumo_kWh_Mes,Electrodomesticos,Tarifa
+MED-001,110,4,Subsidiada
+MED-002,130,5,Bajo Consumo
+MED-003,100,3,Subsidiada
+MED-004,125,5,Social
+MED-005,1400,22,DAC (Alto Consumo)
+MED-006,1650,26,Comercial
+MED-007,1500,24,DAC (Alto Consumo)
+MED-008,1750,28,Residencial Lujo
+MED-009,420,11,Estándar
+MED-010,480,13,Media
+MED-011,400,10,Estándar
+MED-012,450,12,Familiar
